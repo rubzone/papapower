@@ -6,9 +6,15 @@ Een rustige coach in Claude voor vaders onder druk: scheiding, co-ouderschap, om
 
 ## Installeren
 
-**Als plugin (krijgt updates):** ga in Claude naar **Plugins** → **Add** → **Add marketplace** en vul het adres van deze repository in. Zet daarna PapaPower aan.
+**Als plugin (krijgt updates):** ga in Claude naar **Plugins** → **Add** → **Add marketplace** en plak dit adres:
 
-**Als losse skill:** download `papapower.skill` (een ZIP), ga naar **Plugins** → **Add** → **Upload plugin** en kies het bestand.
+```
+https://github.com/rubzone/papapower
+```
+
+ Zet daarna PapaPower aan.
+
+**Als losse skill:** download [`papapower.skill`](https://github.com/rubzone/papapower/raw/main/papapower.skill) (een ZIP), ga naar **Plugins** → **Add** → **Upload plugin** en kies het bestand.
 
 Skills werken op alle Claude-abonnementen, ook gratis. Zet wel **Code uitvoeren en bestanden maken** aan in je instellingen.
 

@@ -1,0 +1,9 @@
+{
+  "name": "papapower",
+  "displayName": "PapaPower",
+  "version": "1.7.0",
+  "description": "PapaPower: rustige coach voor vaders onder druk rond scheiding, co-ouderschap, omgang, jeugdhulp, Sociaal Team, Raad of rechter. Kinderen voorop, de-escalerend, geen oorlogscoach.",
+  "author": { "name": "PapaPower" },
+  "keywords": ["vaders", "scheiding", "co-ouderschap", "omgang", "jeugdhulp", "nederlands"],
+  "icon": "./logo.png"
+}

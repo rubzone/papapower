@@ -1,0 +1,7 @@
+{
+  "name": "papapower",
+  "owner": { "name": "PapaPower" },
+  "plugins": [
+    { "name": "papapower", "source": "./plugins/papapower", "description": "PapaPower: rustige coach voor vaders onder druk rond scheiding, co-ouderschap, omgang, jeugdhulp, Sociaal Team, Raad of rechter. Kinderen voorop, de-escalerend, geen oorlogscoach." }
+  ]
+}

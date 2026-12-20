@@ -17,7 +17,7 @@ Een rustige coach in Claude voor vaders onder druk: scheiding, co-ouderschap, om
 https://github.com/rubzone/papapower
 ```
 
-5. Zoek PapaPower op en zet hem aan.
+5. PapaPower staat nu in de lijst met plugins. Open hem en klik op **Add / Toevoegen**.
 
 **Als losse skill:** download [`papapower.skill`](https://github.com/rubzone/papapower/raw/main/papapower.skill) (een ZIP), ga naar **Plugins** → **Add** → **Upload plugin** en kies het bestand.
 
